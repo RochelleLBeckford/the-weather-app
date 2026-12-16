@@ -1,6 +1,6 @@
 <!-- & This creates a banner for the ReadMe -->
 <div align="center">
-    <img src="img/a-header/cherry-blossom-matcha-sword-maiden.png" alt="Cherry Blossom Matcha Sword Maiden" width="90%" height="400">
+    <img src="img/a-header/cherry-blossom-matcha-sword-maiden.png" alt="Cherry Blossom Matcha Sword Maiden" width="100%" height="400">
 </div>
 
 <h1 align="center">🌸 The Weather App 🌸 </h1>
