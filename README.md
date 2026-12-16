@@ -209,4 +209,4 @@
 <hr>
 
 -   [ ] Link to visit the live Weather App:
-    -   [ ] <a href="" target="_blank">🌸 The Weather App 🌸</a>
+    -   [ ] <a href="https://rlb-the-weather-app.netlify.app/" target="_blank">🌸 The Weather App 🌸</a>
