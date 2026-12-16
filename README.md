@@ -209,4 +209,4 @@
 <hr>
 
 -   [ ] Link to visit the live Weather App:
-    -   [ ] <a href="" target="_blank">🌸 Weather App 🌸</a>
+    -   [ ] <a href="" target="_blank">🌸 The Weather App 🌸</a>

@@ -10,7 +10,7 @@ async function fetchWeather() {
     // ~ Declare a variable that will house the weather API
     // ~ Replace the API Key with blank strings -> never share API Key
     // const apiKey = "REPLACE WITH YOUR API KEY";
-    const apiKey = " ";
+    const apiKey = "Removed my API Key since commited to GitHub";
 
     // ~ Define a conditional statement that will display a message for an empty string
     if (searchInput == "") {
@@ -29,6 +29,7 @@ async function fetchWeather() {
         // ~ Declare country code as an integer which is needed for the GeoCoding API
         // ~ The country code for the US is 1
         const countryCode = 1;
+
         // ~ Declare a variable for the API endpoint which includes the countryCode and apiKey previously defined
         const geocodeURL = `https://api.openweathermap.org/geo/1.0/direct?q=${searchInput.replace(" ", "%20")},${countryCode}&limit=1&appid=${apiKey}`;
 
@@ -66,6 +67,7 @@ async function fetchWeather() {
 
     // ~ Define a function that will get current weather data based on those coordinates
     // ~ It accepts a lon & lat param that will be used in the API call for the current weather data. This info comes from the getLonAndLat function
+    // ~ Also accepts the cityName as a param
     // ~ Since this function works with fetch response data then will get an async keyword
     async function getWeatherData(lon, lat) {
         // ~ Declare a variable to assign the other OpenWeather API endpoint string
@@ -84,8 +86,9 @@ async function fetchWeather() {
         const data = await response.json();
 
         // ~ Display the information from the data variable to see what the requested API data is
-        // ~ Place the weather info beside the icon
+        // ~ Place the wether info beside the icon (if added) or just display the text
         weatherDataSection.style.display = "flex";
+
         // ~ .innerHTML -> assign new HTML to the selected element
         // ~Image that represents the current weather
         // ~ For the location/city -> data.name
@@ -105,11 +108,11 @@ async function fetchWeather() {
     // ~ Use the functions to finish writing the fetchWeather() function
     // ~ First reset the value of the searchInput to an empty string so that the text input is cleared on the app after searching
     document.getElementById("search").value = "";
-    // ~ Declare a variable with the longitude and latitude data returned by the getLonAndLat() function
+    // ~ Declare a variable with the longitude, latitude, and cityName data returned by the getLonAndLat() function
     const geocodeData = await getLonAndLat();
     // ~ Check if geocodeData exists -> so does not crash if not found
     if (!geocodeData) return;
-    // ~ Call the getWeatherData() and pass in the .lon & .lat properties of the geocodeData variable
+    // ~ Call the getWeatherData() and get the weather data and pass in the city name for display
     await getWeatherData(geocodeData.lon, geocodeData.lat);
     // ~ Data returned by getLonAndLat() is asynchronous response data thus need to add an async keyword: change function fetchWeather() {} -> async function fetchWeather () {}
 }
