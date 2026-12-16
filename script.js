@@ -10,7 +10,7 @@ async function fetchWeather() {
     // ~ Declare a variable that will house the weather API
     // ~ Replace the API Key with blank strings -> never share API Key
     // const apiKey = "REPLACE WITH YOUR API KEY";
-    const apiKey = "eaf955a79b853a81427d1e3e99b65456";
+    const apiKey = " ";
 
     // ~ Define a conditional statement that will display a message for an empty string
     if (searchInput == "") {
